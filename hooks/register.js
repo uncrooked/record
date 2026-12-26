@@ -1,6 +1,6 @@
 // Record: one row above the line you write in, and /record.
 //
-// Press it, point at your page in your browser, talk, press Done. What you said and what you pointed at comes into this chat.
+// Press it, point at your page in Chrome, talk, press Done. What you said and what you pointed at comes into this chat.
 // The recording is made by Uncrooked, a Mac app. This file draws the row and asks the app's helper, a program on this Mac:
 //   connect row           how the row should look here
 //   connect record        begin a recording for this chat, and tell how it goes until it has arrived
@@ -175,7 +175,7 @@ async function typed($, e) {
 
 // /record, or the nearest that is free.
 async function name($) {
-  const description = 'Point at your page in your browser and talk. It lands in this chat', argumentHint = '[done]'
+  const description = 'Point at your page in Chrome and talk. It lands in this chat', argumentHint = '[done]'
   try { await $.command.register({ name: 'record', description, argumentHint, immediate: true }); row.command = 'record'; return } catch {}
   try { await $.command.register({ name: 'record-page', description, argumentHint, immediate: true }); row.command = 'record-page' } catch {}
 }

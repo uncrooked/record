@@ -1,6 +1,6 @@
 # Uncrooked for Claude Code
 
-A Record button above the line you write in. Press it, point at what's wrong on your page in your own browser and say it. Each thing you point at arrives in that chat with its place in the code, and Claude gets to work.
+A Record button above the line you write in. Press it, point at what's wrong on your page in Chrome and say it. Each thing you point at arrives in that chat with its place in the code, and Claude gets to work.
 
 ![The row at rest, while it records, and the note as it arrives in the chat](row.png)
 
@@ -18,7 +18,7 @@ brew install --cask uncrooked/tap/uncrooked
 /plugin install uncrooked --marketplace uncrooked/record
 ```
 
-The app makes the recording and writes down what you say, on your own Mac. The first 10 recordings are free, after that it is [a subscription](https://uncrooked.app/buy?from=github). It needs a Mac with Apple silicon, macOS 15 or later, and Chrome, Safari, Edge, Brave or Vivaldi.
+The app makes the recording and writes down what you say, on your own Mac. The first 10 recordings are free, after that it is [a subscription](https://uncrooked.app/buy?from=github). It needs a Mac with Apple silicon, macOS 15 or later, and Chrome.
 
 You have the app and pressed Join beside Claude Code? Then the button is there already, and you can leave out step 2. Without the app this plugin only draws the row and tells you where the app is.
 
@@ -26,7 +26,7 @@ You have the app and pressed Join beside Claude Code? Then the button is there a
 
 | You | What happens |
 | --- | --- |
-| press `Record`, or type `/record` | Uncrooked records your page in your browser, for the chat you pressed it in. The row shows the time and how many things you pointed at. |
+| press `Record`, or type `/record` | Uncrooked records your page in Chrome, for the chat you pressed it in. The row shows the time and how many things you pointed at. |
 | press `Done`, or type `/record done` | The recording ends and is written up on your Mac. |
 | press `✕` instead | The recording is thrown away. Claude never hears of it. The row says `Thrown away`, with an `Undo` for eight seconds. |
 | nothing more | Your sentences come into this chat as your own message, with each thing you pointed at and its line of code. The row says `Sent, 3 things`, and Claude gets to work with all of the note, the pictures too. A chat that is already at work gets it from the app instead, between two steps. |
@@ -60,7 +60,7 @@ It does not see your prompts, Claude's answers or the tools Claude uses. It send
 ## If something is off
 
 - **No row?** It needs Claude Code 2.1.287 or newer, and a project with a page in it. `/record` works everywhere.
-- **"Open a page in Chrome to begin"** (or your browser's name): open the page you are building in a supported browser first.
+- **"Open a page in Chrome to begin"**: open the page you are building in Chrome first.
 - **"Not set up yet. Finish it"**: Uncrooked still needs an answer from you. Its window is open.
 - **"Copied, one paste left"**: the chat could not be reached. The note is on your clipboard, paste it here.
 

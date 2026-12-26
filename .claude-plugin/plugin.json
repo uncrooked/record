@@ -1,8 +1,8 @@
 {
   "name": "uncrooked",
   "displayName": "Uncrooked",
-  "version": "1.0.1",
-  "description": "Press Record, point at what's wrong on your page in your own browser and say it. Each thing you point at arrives with its place in the code, in the chat you pressed, and what you say is written down on your own Mac. Needs the Uncrooked app for Mac.",
+  "version": "1.0.0",
+  "description": "Press Record, point at what's wrong on your page in Chrome and say it. Each thing you point at arrives with its place in the code, in the chat you pressed, and what you say is written down on your own Mac. Needs the Uncrooked app for Mac.",
   "author": { "name": "Meridian 15 Ltd.", "url": "https://uncrooked.app" },
   "homepage": "https://uncrooked.app",
   "repository": "https://github.com/uncrooked/record",
@@ -10,5 +10,5 @@
   "termsOfServiceUrl": "https://uncrooked.app/terms",
   "network": { "hosts": [] },
   "license": "MIT",
-  "keywords": ["record", "voice", "feedback", "design", "browser", "chrome", "safari", "macos"]
+  "keywords": ["record", "voice", "feedback", "design", "browser", "chrome", "macos"]
 }
