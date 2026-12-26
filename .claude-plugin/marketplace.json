@@ -1,0 +1,13 @@
+{
+  "name": "uncrooked",
+  "description": "The Record button for Claude Code, by the makers of Uncrooked.",
+  "owner": { "name": "Meridian 15 Ltd.", "email": "hello@uncrooked.app" },
+  "plugins": [
+    {
+      "name": "uncrooked",
+      "source": "./",
+      "description": "Press Record, point at what's wrong on your page in Chrome and say it. Each thing you point at arrives with its place in the code, in the chat you pressed. Needs the Uncrooked app for Mac.",
+      "category": "design"
+    }
+  ]
+}
