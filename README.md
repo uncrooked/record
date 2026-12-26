@@ -55,7 +55,7 @@ All of it is in [hooks/register.js](hooks/register.js), written to be read.
 
 It does not see your prompts, Claude's answers or the tools Claude uses. It sends nothing to anybody else, keeps nothing and installs nothing. A web page, another plugin or Claude itself cannot begin a recording through it: that takes your press or your own `/record`.
 
-**What the app does** is a matter of its own. The first time, it asks whether it may join Claude Code. After your yes it adds a few lines to your settings there, so that the pictures come along, and its menu takes them out again. To bring a note to the right chat it goes through the list of your chats and looks into a chat for its name, for what it made, and to see that the note has arrived. All of that stays on your Mac. The whole of it is in the privacy policy: https://uncrooked.app/privacy
+**What the app does** is a matter of its own. The first time, it asks whether it may join Claude Code. After your yes it adds a few lines to your settings there, so that the pictures come along, and its menu takes them out again. To bring a note to the right chat it goes through the list of your chats and looks into a chat for its name, for what it made, and to see that the note has arrived. While it hands a note in, for a second or two, it reads what you send in that chat, to lay the pictures beside it, and after a step of Claude's it may look at what that step brought, only to see whether one of Claude's helpers made it. It keeps nothing of either, and all of it stays on your Mac. The whole of it is in the privacy policy: https://uncrooked.app/privacy
 
 ## If something is off
 
