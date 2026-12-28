@@ -1,6 +1,6 @@
 # Uncrooked for Claude Code
 
-A Record button above the line you write in. Press it, point at what's wrong on your page in your own browser and say it. Each thing you point at arrives in that chat with its place in the code, and Claude gets to work.
+Uncrooked is a Mac app that records your browser window and your voice, and sends your coding agent what you point at. This plugin puts its Record button into Claude Code, above the line you write in. Press it, point at a visual bug on your localhost page and say what's wrong. Each thing arrives in that chat with a picture, the file and the line of code it found, and Claude gets to work.
 
 ![The row at rest, while it records, and the note as it arrives in the chat](row.png)
 
