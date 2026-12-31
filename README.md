@@ -66,6 +66,14 @@ It does not see your prompts, Claude's answers or the tools Claude uses. It send
 
 Questions: hello@uncrooked.app
 
+## Read more
+
+- [27 tools that show a coding agent what you mean on a page, compared](https://uncrooked.app/compare)
+- [How Uncrooked knows what "this" is when you point](https://uncrooked.app/claude-code-annotate)
+- [Claude Code voice mode, and what goes wrong](https://uncrooked.app/talk-to-claude-code)
+- [What is Agentation? We tried it](https://uncrooked.app/what-is-agentation)
+- [Instead of Clipy or Peka](https://uncrooked.app/clipy-and-peka-alternatives)
+
 ## Licence
 
 MIT, Meridian 15 Ltd. Uncrooked is not made or endorsed by Anthropic.
